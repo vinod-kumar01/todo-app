@@ -1,0 +1,14 @@
+.todo-status-group {
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    background-color: #f3f6f9;
+    padding: 12px 20px;
+    border-radius:  4px;
+  }
+}
+
+.list-section {
+    padding: 16px;
+}
