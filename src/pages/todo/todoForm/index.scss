@@ -1,0 +1,25 @@
+.todo-form {
+  display: flex;
+  flex-direction: column;
+
+  &__fields {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 24px;
+  }
+
+  &__field-error {
+    left: 4px;
+    top: 24px;
+    position: absolute;
+    color: red;
+    font-size: 11px;
+  }
+
+  &__actions {
+    margin-top: 28px;
+    display: flex;
+    justify-content: space-between;
+  }
+}
